@@ -1227,10 +1227,6 @@ button {
   padding-top: 0.75rem;
 }
 
-.project-links {
-  margin-top: -0.25rem;
-}
-
 .projects-more {
   display: flex;
   flex-wrap: wrap;
