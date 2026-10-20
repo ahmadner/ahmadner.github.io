@@ -1,0 +1,15 @@
+{
+  "name": "Ahmad Nueirat — Full Stack Web Developer",
+  "short_name": "Ahmad Nueirat",
+  "description": "Portfolio of Ahmad Nueirat, Full Stack Web Developer.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#f7f6f3",
+  "theme_color": "#f7f6f3",
+  "icons": [
+    { "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

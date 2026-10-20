@@ -1,90 +1,680 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="en" dir="ltr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ahmad Nueirat</title>
-  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
-  <style>
-    body {
-      min-height: 100vh;
-    }
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ahmad Nueirat — Full Stack Web Developer</title>
+  <meta name="description" content="Ahmad Nueirat is a Full Stack Web Developer in Ramallah, Palestine, with 3+ years of experience building production web applications with Laravel, Livewire, Alpine.js, Tailwind CSS and Filament.">
+  <meta name="author" content="Ahmad Nueirat">
+  <link rel="canonical" href="https://ahmadner.github.io/">
 
-    .footer {
-      background-color: #343a40;
-      color: #ffffff;
-      text-align: center;
-      padding: 20px;
-    }
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f7f6f3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f0f11" media="(prefers-color-scheme: dark)">
 
-  </style>
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Ahmad Nueirat">
+  <meta property="og:title" content="Ahmad Nueirat — Full Stack Web Developer">
+  <meta property="og:description" content="Full Stack Web Developer building production-grade web applications with Laravel and the TALL stack — from database schema to deployed interface.">
+  <meta property="og:url" content="https://ahmadner.github.io/">
+  <meta property="og:image" content="https://ahmadner.github.io/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ahmad Nueirat — Full Stack Web Developer. Laravel, Livewire, Alpine.js, Tailwind CSS, Filament.">
+  <meta property="og:locale" content="en_US">
+  <meta property="profile:first_name" content="Ahmad">
+  <meta property="profile:last_name" content="Nueirat">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ahmad Nueirat — Full Stack Web Developer">
+  <meta name="twitter:description" content="Full Stack Web Developer building production-grade web applications with Laravel and the TALL stack.">
+  <meta name="twitter:image" content="https://ahmadner.github.io/assets/img/og-image.jpg">
+
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400;500&amp;family=Instrument+Serif:ital@1&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      try {
+        var theme = localStorage.getItem('theme');
+        if (theme === 'light' || theme === 'dark') root.setAttribute('data-theme', theme);
+      } catch (e) {}
+      // If the main script never runs, fall back to the no-JS layout.
+      setTimeout(function () {
+        if (!window.__portfolioReady) root.classList.add('js-failed');
+      }, 3000);
+    })();
+  </script>
+  <script src="assets/js/main.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ahmad Nueirat",
+    "jobTitle": "Full Stack Web Developer",
+    "url": "https://ahmadner.github.io/",
+    "image": "https://ahmadner.github.io/assets/img/ahmad-nueirat-400.jpg",
+    "email": "mailto:ahmadmnueirat@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Ramallah", "addressCountry": "PS" },
+    "worksFor": { "@type": "Organization", "name": "UBS — Unique Beanies Solution" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Palestine Technical University – Kadoorie" },
+    "sameAs": ["https://github.com/ahmadner"],
+    "knowsAbout": ["Laravel", "Livewire", "Filament", "Alpine.js", "Tailwind CSS", "PHP", "MySQL", "RESTful APIs", "OpenAI API", "Linux"]
+  }
+  </script>
 </head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<body class="d-flex flex-column">
-  <nav class="navbar navbar-expand-md navbar-dark bg-dark">
-    <div class="container">
-      <a class="navbar-brand" href="index.html">Ahmad Nueirat</a>
-      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
-        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.4 7.55L3.5 20.5l1.45-4.6A8.5 8.5 0 1 1 20.5 11.5Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2.5V6M15 2.5V6M9 18v3.5M15 18v3.5M2.5 9H6M2.5 15H6M18 9h3.5M18 15h3.5M10 10h4v4h-4z"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 9.5 12 4.5 2 9.5l10 5 10-5Z"/><path d="M6 11.5v5c3.5 2.5 8.5 2.5 12 0v-5M22 9.5v6"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="16.5" rx="2"/><path d="M16 2.5v4M8 2.5v4M3 10h18M8 14h2M14 14h2M8 17.5h2"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5v15Zm0 0A2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol>
+    <symbol id="i-github" viewBox="0 0 16 16"><path fill="currentColor" stroke="none" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></symbol>
+  </svg>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <img class="brand-mark" src="assets/icons/favicon.svg" width="32" height="32" alt="">
+        <span class="brand-name">Ahmad Nueirat</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" data-nav-toggle hidden>
+          <svg class="icon icon-open" aria-hidden="true"><use href="#i-menu"/></svg>
+          <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"/></svg>
+          <span class="visually-hidden" data-nav-label>Open menu</span>
+        </button>
+        <div class="nav-menu" id="nav-menu">
+          <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#resume">Resume</a></li>
+          </ul>
+          <a class="btn btn-primary btn-sm nav-cta" href="#contact">Get in touch</a>
+        </div>
+      </nav>
+
+      <button class="icon-btn theme-toggle" type="button" data-theme-toggle hidden>
+        <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        <span class="visually-hidden" data-theme-label>Switch theme</span>
       </button>
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ml-auto">
-          <li class="nav-item">
-            <a class="nav-link" href="Summary.html">Summary</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Full Stack Web Developer · Ramallah, Palestine</p>
+          <h1 class="hero-title" id="hero-title">Ahmad Nueirat</h1>
+          <p class="hero-tagline">I build production-grade web applications with Laravel and the TALL stack — <em>from schema to screen.</em></p>
+          <p class="hero-lead">Over three years of building AI-integrated platforms, e-learning and booking systems, and enterprise telecom applications — owning each one from requirements and system design through implementation and deployment.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">
+              View projects
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+            </a>
+            <a class="btn btn-secondary" href="assets/files/Ahmad-Nueirat-Resume.pdf" download="Ahmad-Nueirat-Resume.pdf">
+              <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
+              Download resume
+            </a>
+          </div>
+          <dl class="hero-meta">
+            <div>
+              <dt>Currently</dt>
+              <dd>Full Stack Developer at UBS</dd>
+            </div>
+            <div>
+              <dt>Core stack</dt>
+              <dd>Laravel · Livewire · Alpine.js · Tailwind CSS · Filament</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="portrait">
+            <picture>
+              <source type="image/webp" srcset="assets/img/ahmad-nueirat-280.webp 280w, assets/img/ahmad-nueirat-400.webp 400w" sizes="(min-width: 960px) 360px, 280px">
+              <img src="assets/img/ahmad-nueirat-400.jpg" width="400" height="500" alt="Portrait of Ahmad Nueirat" fetchpriority="high" decoding="async">
+            </picture>
+          </figure>
+          <div class="terminal" aria-hidden="true">
+            <div class="terminal-bar"><span></span><span></span><span></span><span class="terminal-title">~/ahmad</span></div>
+            <pre class="terminal-body"><span class="t-prompt">$</span> whoami
+<span class="t-out">ahmad nueirat · full stack dev</span>
+<span class="t-prompt">$</span> stack --core
+<span class="t-out">laravel  livewire  filament</span>
+<span class="t-out">alpine.js  tailwind css</span></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-num" aria-hidden="true">01</p>
+          <h2 class="section-title" id="about-title">About</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="prose reveal">
+            <p class="prose-lead">I'm a Full Stack Web Developer based in Ramallah, Palestine, with more than three years of experience building production web applications. I specialise in the TALL stack — Tailwind CSS, Alpine.js, Laravel and Livewire — together with Filament for admin interfaces.</p>
+            <p>I take ownership of the full development lifecycle: analysing requirements, designing systems and database schemas, building clean RESTful APIs and responsive frontends, then deploying and maintaining them on Linux servers. My work spans AI-integrated platforms built on the OpenAI API, e-learning and booking systems, and enterprise telecom applications.</p>
+            <p>I studied Programming and Network Management at Palestine Technical University – Kadoorie (PTUK), where I also earned a CCNA certification. That networking and systems background — server administration, Bash scripting and web security — shapes how I build: with performance, reliability and security in mind from the start.</p>
+          </div>
+
+          <dl class="facts reveal">
+            <div><dt>Based in</dt><dd>Ramallah, Palestine</dd></div>
+            <div><dt>Experience</dt><dd>3+ years, full stack</dd></div>
+            <div><dt>Current role</dt><dd>Full Stack Developer, UBS</dd></div>
+            <div><dt>Also</dt><dd>Freelance developer on Upwork</dd></div>
+            <div><dt>Certification</dt><dd>CCNA Networking</dd></div>
+          </dl>
+        </div>
+
+        <h3 class="subhead reveal">How I work</h3>
+        <ul class="principles">
+          <li class="principle reveal">
+            <p class="principle-num" aria-hidden="true">/01</p>
+            <h4>End-to-end ownership</h4>
+            <p>From requirements analysis and system design through implementation, deployment and maintenance.</p>
           </li>
-          <li class="nav-item">
-            <a class="nav-link" href="education.html">Education</a>
+          <li class="principle reveal">
+            <p class="principle-num" aria-hidden="true">/02</p>
+            <h4>Maintainable architecture</h4>
+            <p>Service layers, clear separation of concerns and solid OOP principles keep codebases easy to extend.</p>
           </li>
-          <li class="nav-item">
-            <a class="nav-link" href="projects.html">Projects</a>
+          <li class="principle reveal">
+            <p class="principle-num" aria-hidden="true">/03</p>
+            <h4>Performance &amp; security</h4>
+            <p>Performance stays at the forefront, informed by hands-on knowledge of web security and ethical hacking.</p>
           </li>
-          <li class="nav-item">
-            <a class="nav-link" href="competencies.html">Competencies</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="courses.html">courses</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="interests.html">interests</a>
+          <li class="principle reveal">
+            <p class="principle-num" aria-hidden="true">/04</p>
+            <h4>Product-minded collaboration</h4>
+            <p>Turning business requirements into scalable solutions, with clear communication and thorough code reviews.</p>
           </li>
         </ul>
       </div>
-    </div>
-  </nav>
+    </section>
 
-  <div class="container mt-4 d-flex align-items-center justify-content-center">
-    <img src="imgs/ahmadner.png" alt="avatar" class="rounded-circle ml-3 mx-4" style="max-width: 100px;">
-    <h1 align="center">Hi 👋, I'm Ahmad Nueirat</h1>
-  </div>
+    <!-- Skills -->
+    <section class="section section--alt" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-num" aria-hidden="true">02</p>
+          <h2 class="section-title" id="skills-title">Technical skills</h2>
+          <p class="section-intro">The technologies I use to design, build and run web applications. <span class="legend"><span class="legend-dot" aria-hidden="true"></span>Core stack</span></p>
+        </div>
 
-  <div class="mt-4 container flex-grow-1">
-    <div class="table-responsive">
-      <table class="table table-striped table-bordered">
-        <tbody>
-          <tr>
-            <th scope="row">Whatsapp:</th>
-            <td><a href="tel:+972568397341">+972 56-8397-341</a></td>
-          </tr>
-          <tr>
-            <th scope="row">E-mail:</th>
-            <td><a href="mailto:ahmadmnueirat@gmail.com">ahmadmnueirat@gmail.com</a></td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-    <a href="files/ahmadNueiratCV.pdf" class="btn btn-primary">Download CV</a>
-  </div>
+        <div class="skills">
+          <div class="skill-row reveal">
+            <h3 class="skill-cat">Backend &amp; APIs</h3>
+            <ul class="chips">
+              <li class="chip chip--core">Laravel</li>
+              <li class="chip chip--core">Livewire</li>
+              <li class="chip chip--core">Filament</li>
+              <li class="chip">Grails</li>
+              <li class="chip">RESTful APIs</li>
+              <li class="chip">Laravel Passport</li>
+              <li class="chip">Laravel Socialite</li>
+            </ul>
+          </div>
+          <div class="skill-row reveal">
+            <h3 class="skill-cat">Frontend</h3>
+            <ul class="chips">
+              <li class="chip chip--core">Tailwind CSS</li>
+              <li class="chip chip--core">Alpine.js</li>
+              <li class="chip">React</li>
+              <li class="chip">Bootstrap</li>
+              <li class="chip">jQuery</li>
+              <li class="chip">Ajax</li>
+            </ul>
+          </div>
+          <div class="skill-row reveal">
+            <h3 class="skill-cat">Languages</h3>
+            <ul class="chips">
+              <li class="chip">PHP</li>
+              <li class="chip">JavaScript</li>
+              <li class="chip">Python</li>
+              <li class="chip">Groovy</li>
+              <li class="chip">C++</li>
+              <li class="chip">Bash</li>
+              <li class="chip">HTML</li>
+              <li class="chip">CSS</li>
+            </ul>
+          </div>
+          <div class="skill-row reveal">
+            <h3 class="skill-cat">Databases</h3>
+            <ul class="chips">
+              <li class="chip">MySQL</li>
+              <li class="chip">PostgreSQL</li>
+              <li class="chip">Oracle Database</li>
+            </ul>
+          </div>
+          <div class="skill-row reveal">
+            <h3 class="skill-cat">DevOps &amp; servers</h3>
+            <ul class="chips">
+              <li class="chip">Linux: Ubuntu, Red Hat, Debian</li>
+              <li class="chip">Windows Server</li>
+              <li class="chip">Docker</li>
+              <li class="chip">Nginx</li>
+              <li class="chip">Apache</li>
+              <li class="chip">Tomcat</li>
+              <li class="chip">Microsoft IIS</li>
+              <li class="chip">VMware</li>
+            </ul>
+          </div>
+          <div class="skill-row reveal">
+            <h3 class="skill-cat">Tools &amp; integrations</h3>
+            <ul class="chips">
+              <li class="chip">Git</li>
+              <li class="chip">Postman</li>
+              <li class="chip">OpenAI API</li>
+              <li class="chip">Telegram Bot API</li>
+              <li class="chip">Apache Kafka</li>
+              <li class="chip">XAMPP</li>
+            </ul>
+          </div>
+          <div class="skill-row reveal">
+            <h3 class="skill-cat">Networking &amp; security</h3>
+            <ul class="chips">
+              <li class="chip">CCNA</li>
+              <li class="chip">Network management</li>
+              <li class="chip">Web security</li>
+              <li class="chip">Ethical hacking</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
 
+    <!-- Experience -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-num" aria-hidden="true">03</p>
+          <h2 class="section-title" id="experience-title">Professional experience</h2>
+          <p class="section-intro">Employment and freelance work. Personal and client projects are listed separately under <a href="#projects">Projects</a>.</p>
+        </div>
 
-  <footer class="footer">
-    <div class="container">
-      <p>Designed and developed by Ahmad Nueirat</p>
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-meta">
+              <p class="timeline-date"><time datetime="2023-09">Sep 2023</time> – Present</p>
+              <p class="tag">Employment</p>
+            </div>
+            <div class="timeline-body">
+              <h3 class="timeline-role">Full Stack Developer</h3>
+              <p class="timeline-org">UBS — Unique Beanies Solution <span aria-hidden="true">·</span> Al-Masyoun, Ramallah</p>
+              <ul class="bullets">
+                <li>Engineer and maintain multiple full-stack enterprise web applications in a fast-paced software company.</li>
+                <li>Own features end to end — from database schema design and API development to front-end implementation and server deployment.</li>
+                <li>Work closely with stakeholders to translate business requirements into scalable, maintainable technical solutions.</li>
+                <li>Uphold code quality through thorough code reviews and adherence to best practices.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-meta">
+              <p class="timeline-date"><time datetime="2023">2023</time> – Present</p>
+              <p class="tag">Enterprise engagement</p>
+            </div>
+            <div class="timeline-body">
+              <h3 class="timeline-role">Software Developer</h3>
+              <p class="timeline-org">Telecommunications company, with UBS <span aria-hidden="true">·</span> Ramallah</p>
+              <ul class="bullets">
+                <li>Design, develop and maintain enterprise-level telecom web applications with a focus on scalability, performance and high availability.</li>
+                <li>Contribute across multiple system modules, improving user-facing workflows and optimising backend data-processing pipelines.</li>
+                <li>Collaborate with cross-functional teams on service integration for critical business operations that handle high volumes of daily transactions.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-meta">
+              <p class="timeline-date"><time datetime="2022-09">Sep 2022</time> – Present</p>
+              <p class="tag">Freelance</p>
+            </div>
+            <div class="timeline-body">
+              <h3 class="timeline-role">Full Stack Developer</h3>
+              <p class="timeline-org">Upwork <span aria-hidden="true">·</span> Remote</p>
+              <ul class="bullets">
+                <li>Deliver end-to-end web solutions for international clients across e-learning, hospitality and service platforms.</li>
+                <li>Manage the complete project lifecycle — requirements gathering, system architecture, development, testing and deployment.</li>
+                <li>Meet tight deadlines while keeping client communication clear and consistent.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section section--alt" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-num" aria-hidden="true">04</p>
+          <h2 class="section-title" id="projects-title">Featured projects</h2>
+          <p class="section-intro">Selected work across AI integration, e-learning, hospitality and academic platforms.</p>
+        </div>
+
+        <div class="projects">
+          <article class="project project--featured reveal" aria-labelledby="p-skin">
+            <div class="project-main">
+              <div class="project-top">
+                <span class="project-icon" aria-hidden="true"><svg class="icon"><use href="#i-chip"/></svg></span>
+                <p class="project-meta"><span class="tag tag--accent">AI integration</span><span>Ongoing</span></p>
+              </div>
+              <h3 class="project-title" id="p-skin">Skin Analysis Backend System</h3>
+              <p class="project-desc">A production-ready Laravel 10 backend for a mobile skin analysis app running on Android POS devices in kiosk mode. It analyses user-submitted facial images with the OpenAI GPT API and returns personalised skin insights in Arabic or English.</p>
+              <ul class="bullets">
+                <li>GPT-powered analysis engine with personalised recommendations</li>
+                <li>Secure authentication with Laravel Passport, plus Google and Facebook sign-in via Socialite</li>
+                <li>Bilingual Arabic/English responses over a RESTful API</li>
+                <li>Service-layer architecture for a clean separation of concerns</li>
+                <li>Ubuntu-hosted backend serving a Flutter frontend on kiosk-mode POS devices</li>
+              </ul>
+              <ul class="chips chips--sm" aria-label="Technologies">
+                <li class="chip">Laravel 10</li>
+                <li class="chip">OpenAI GPT API</li>
+                <li class="chip">Laravel Passport</li>
+                <li class="chip">Laravel Socialite</li>
+                <li class="chip">MySQL</li>
+                <li class="chip">Ubuntu</li>
+                <li class="chip">Flutter</li>
+              </ul>
+            </div>
+
+            <figure class="arch">
+              <figcaption class="arch-caption">System overview</figcaption>
+              <ol class="arch-flow">
+                <li class="arch-node">
+                  <span class="arch-label">Client</span>
+                  <strong>Flutter app</strong>
+                  <span>Android POS · kiosk mode</span>
+                </li>
+                <li class="arch-node arch-node--core">
+                  <span class="arch-label">Backend</span>
+                  <strong>Laravel 10 REST API</strong>
+                  <span>Passport · Socialite · service layer</span>
+                </li>
+                <li class="arch-split">
+                  <div class="arch-node">
+                    <span class="arch-label">AI</span>
+                    <strong>OpenAI GPT</strong>
+                    <span>Image-based insights</span>
+                  </div>
+                  <div class="arch-node">
+                    <span class="arch-label">Data</span>
+                    <strong>MySQL</strong>
+                    <span>Ubuntu server</span>
+                  </div>
+                </li>
+              </ol>
+            </figure>
+          </article>
+
+          <article class="project reveal" aria-labelledby="p-ustudy">
+            <div class="project-top">
+              <span class="project-icon" aria-hidden="true"><svg class="icon"><use href="#i-cap"/></svg></span>
+              <p class="project-meta"><span class="tag">Full stack</span><time datetime="2024-09">Sep 2024</time></p>
+            </div>
+            <h3 class="project-title" id="p-ustudy">U-Study Academy</h3>
+            <p class="project-desc">An educational platform for a Palestinian academy, connecting students with specialised learning programs. A multi-role dashboard serves administrators, instructors and students, covering course management, enrolment tracking and content delivery.</p>
+            <ul class="bullets">
+              <li>Role-based access for administrators, instructors and students</li>
+              <li>Dynamic course creation and enrolment management</li>
+              <li>Ajax-driven interactions for a smooth, responsive experience</li>
+              <li>Admin panel for content moderation and reporting</li>
+            </ul>
+            <ul class="chips chips--sm" aria-label="Technologies">
+              <li class="chip">Laravel</li>
+              <li class="chip">jQuery</li>
+              <li class="chip">Ajax</li>
+              <li class="chip">Bootstrap</li>
+              <li class="chip">MySQL</li>
+              <li class="chip">Ubuntu</li>
+            </ul>
+          </article>
+
+          <article class="project reveal" aria-labelledby="p-chalets">
+            <div class="project-top">
+              <span class="project-icon" aria-hidden="true"><svg class="icon"><use href="#i-calendar"/></svg></span>
+              <p class="project-meta"><span class="tag">Full stack</span><time datetime="2024-08">Aug 2024</time></p>
+            </div>
+            <h3 class="project-title" id="p-chalets">Chalets Booking Platform</h3>
+            <p class="project-desc">A premium chalet booking platform with a seamless, mobile-first reservation experience. Guests check availability and book securely, while property owners manage listings, reservations and inquiries from their own dashboard.</p>
+            <ul class="bullets">
+              <li>Real-time availability calendar with booking-conflict prevention</li>
+              <li>Secure reservation flow with confirmations and notifications</li>
+              <li>Owner dashboard for listings, bookings and customer inquiries</li>
+              <li>Mobile-first responsive UI with Ajax interactions</li>
+            </ul>
+            <ul class="chips chips--sm" aria-label="Technologies">
+              <li class="chip">Laravel</li>
+              <li class="chip">jQuery</li>
+              <li class="chip">Ajax</li>
+              <li class="chip">Bootstrap</li>
+              <li class="chip">JavaScript</li>
+              <li class="chip">MySQL</li>
+              <li class="chip">Ubuntu</li>
+            </ul>
+          </article>
+
+          <article class="project reveal" aria-labelledby="p-telegram">
+            <div class="project-top">
+              <span class="project-icon" aria-hidden="true"><svg class="icon"><use href="#i-chat"/></svg></span>
+              <p class="project-meta"><span class="tag tag--accent">AI integration</span><time datetime="2022-01">Jan 2022</time></p>
+            </div>
+            <h3 class="project-title" id="p-telegram">Telegram AI Assistant Bot</h3>
+            <p class="project-desc">A conversational Telegram bot powered by the OpenAI ChatGPT API on a Laravel backend. Its webhook-based architecture answers natural-language questions in real time with context-aware replies.</p>
+            <ul class="bullets">
+              <li>Natural-language understanding powered by OpenAI ChatGPT</li>
+              <li>Webhook-based architecture for real-time, low-latency responses</li>
+              <li>Extensible command framework for modular new features</li>
+              <li>Conversation context persisted in MySQL</li>
+            </ul>
+            <ul class="chips chips--sm" aria-label="Technologies">
+              <li class="chip">Laravel</li>
+              <li class="chip">Telegram Bot API</li>
+              <li class="chip">OpenAI ChatGPT API</li>
+              <li class="chip">MySQL</li>
+              <li class="chip">Ubuntu</li>
+            </ul>
+            <p class="project-links">
+              <a class="text-link" href="https://t.me/unvai_bot" target="_blank" rel="noopener">
+                Open in Telegram<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg><span class="visually-hidden"> (opens in a new tab)</span>
+              </a>
+            </p>
+          </article>
+
+          <article class="project reveal" aria-labelledby="p-ufq">
+            <div class="project-top">
+              <span class="project-icon" aria-hidden="true"><svg class="icon"><use href="#i-book"/></svg></span>
+              <p class="project-meta"><span class="tag">Full stack</span><time datetime="2021-01">Jan 2021</time></p>
+            </div>
+            <h3 class="project-title" id="p-ufq">UFQ-Study — University Book Library</h3>
+            <p class="project-desc">A student-focused platform for searching, uploading and downloading university textbooks and academic resources, with an admin panel that reviews content before it is published.</p>
+            <ul class="bullets">
+              <li>Full-text book search with category and subject filtering</li>
+              <li>Secure registration and role-based access control</li>
+              <li>Admin moderation panel for content review and approval</li>
+              <li>Responsive Bootstrap UI designed for students</li>
+            </ul>
+            <ul class="chips chips--sm" aria-label="Technologies">
+              <li class="chip">PHP</li>
+              <li class="chip">MySQL</li>
+              <li class="chip">Bootstrap</li>
+              <li class="chip">JavaScript</li>
+              <li class="chip">CSS</li>
+              <li class="chip">Ubuntu</li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="projects-more reveal">
+          More of my code lives on GitHub.
+          <a class="text-link" href="https://github.com/ahmadner" target="_blank" rel="noopener">
+            github.com/ahmadner<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg><span class="visually-hidden"> (opens in a new tab)</span>
+          </a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-num" aria-hidden="true">05</p>
+          <h2 class="section-title" id="education-title">Education &amp; certifications</h2>
+          <p class="section-intro">Academic background, certification and professional training.</p>
+        </div>
+
+        <ul class="edu-grid">
+          <li class="edu-card reveal">
+            <p class="tag">Education</p>
+            <h3 class="edu-title">Programming &amp; Network Management</h3>
+            <p class="edu-org">Palestine Technical University – Kadoorie (PTUK)</p>
+            <p class="edu-date"><time datetime="2019">2019</time> – <time datetime="2021">2021</time></p>
+          </li>
+          <li class="edu-card reveal">
+            <p class="tag tag--accent">Certification</p>
+            <h3 class="edu-title">CCNA Networking Certification</h3>
+            <p class="edu-org">Palestine Technical University – Kadoorie (PTUK)</p>
+            <p class="edu-date"><time datetime="2019">2019</time> – <time datetime="2021">2021</time></p>
+          </li>
+          <li class="edu-card reveal">
+            <p class="tag">Examination</p>
+            <h3 class="edu-title">Comprehensive Exam (Shamel)</h3>
+            <p class="edu-org">Palestine Technical University – Kadoorie (PTUK)</p>
+            <p class="edu-date"><time datetime="2021-02">Feb 2021</time></p>
+          </li>
+          <li class="edu-card reveal">
+            <p class="tag">Professional training</p>
+            <h3 class="edu-title">Time Management, Project Management, Branding &amp; Communication Skills</h3>
+            <p class="edu-org">Hassib Sabbagh Center &amp; Arab American University (AAUP)</p>
+            <p class="edu-date"><time datetime="2023-08">Aug 2023</time></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Resume -->
+    <section class="section section--tight" id="resume" aria-labelledby="resume-title">
+      <div class="container">
+        <div class="resume-card reveal">
+          <div class="resume-copy">
+            <p class="section-num" aria-hidden="true">06</p>
+            <h2 class="section-title" id="resume-title">Resume</h2>
+            <p>Experience, projects, education and competencies — the complete overview in a single PDF.</p>
+          </div>
+          <div class="resume-actions">
+            <a class="btn btn-primary" href="assets/files/Ahmad-Nueirat-Resume.pdf" download="Ahmad-Nueirat-Resume.pdf">
+              <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
+              Download PDF
+            </a>
+            <a class="btn btn-secondary" href="assets/files/Ahmad-Nueirat-Resume.pdf" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>
+              View in browser<span class="visually-hidden"> (opens in a new tab)</span>
+            </a>
+            <p class="resume-file">PDF · 5 pages · 172 KB</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-head reveal">
+          <p class="section-num" aria-hidden="true">07</p>
+          <h2 class="contact-title" id="contact-title">Have a project in mind? <em>Let's talk.</em></h2>
+          <p class="section-intro">The quickest way to reach me is email or WhatsApp. You'll find my code on GitHub.</p>
+        </div>
+
+        <div class="contact-email-row reveal">
+          <a class="contact-email" href="mailto:ahmadmnueirat@gmail.com">ahmadmnueirat@gmail.com</a>
+          <button class="btn btn-secondary btn-sm copy-btn" type="button" data-copy="ahmadmnueirat@gmail.com" hidden>
+            <svg class="icon icon-copy" aria-hidden="true"><use href="#i-copy"/></svg>
+            <svg class="icon icon-check" aria-hidden="true"><use href="#i-check"/></svg>
+            <span data-copy-label>Copy email</span>
+          </button>
+          <span class="visually-hidden" role="status" data-copy-status></span>
+        </div>
+
+        <ul class="contact-list">
+          <li class="reveal">
+            <a class="contact-item" href="https://wa.me/972568397341" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>
+              <span class="contact-label">WhatsApp<span class="visually-hidden"> (opens in a new tab)</span></span>
+              <span class="contact-value">+972 56-8397-341</span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a class="contact-item" href="https://github.com/ahmadner" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+              <span class="contact-label">GitHub<span class="visually-hidden"> (opens in a new tab)</span></span>
+              <span class="contact-value">github.com/ahmadner</span>
+            </a>
+          </li>
+          <li class="reveal">
+            <div class="contact-item contact-item--static">
+              <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
+              <span class="contact-label">Location</span>
+              <span class="contact-value">Ramallah, Palestine</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© <span data-year>2026</span> Ahmad Nueirat · Full Stack Web Developer</p>
+      <ul class="footer-links">
+        <li><a href="https://github.com/ahmadner" target="_blank" rel="noopener">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        <li><a href="mailto:ahmadmnueirat@gmail.com">Email</a></li>
+        <li><a href="assets/files/Ahmad-Nueirat-Resume.pdf" download="Ahmad-Nueirat-Resume.pdf">Resume</a></li>
+        <li>
+          <a class="to-top" href="#top">Back to top<svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
+        </li>
+      </ul>
     </div>
   </footer>
-
-  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
 </body>
-
 </html>
