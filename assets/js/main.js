@@ -5,9 +5,8 @@
 
   var root = document.documentElement;
   var body = document.body;
-  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  var prefersDark = window.matchMedia('(prefers-color-scheme: dark)');
-  var THEME_COLORS = { light: '#f7f6f3', dark: '#0f0f11' };
+    var prefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+  var THEME_COLORS = { light: '#ffffff', dark: '#0f1115' };
 
   // Loaded late on a slow connection: resume the enhanced layout.
   root.classList.remove('js-failed');
@@ -51,7 +50,7 @@
   var navToggle = document.querySelector('[data-nav-toggle]');
   var navMenu = document.getElementById('nav-menu');
   var navLabel = document.querySelector('[data-nav-label]');
-  var desktop = window.matchMedia('(min-width: 960px)');
+  var desktop = window.matchMedia('(min-width: 880px)');
 
   function setNav(open) {
     if (!navToggle) return;
@@ -133,37 +132,6 @@
     });
   }
 
-  /* ---------- Scroll reveal ---------- */
-  var revealItems = document.querySelectorAll('.reveal');
-
-  function revealAll() {
-    revealItems.forEach(function (el) { el.classList.add('is-visible'); });
-  }
-
-  if (!('IntersectionObserver' in window) || reduceMotion.matches) {
-    revealAll();
-  } else {
-    // Stagger siblings that enter together (capped so nothing feels slow).
-    revealItems.forEach(function (el) {
-      var siblings = Array.prototype.filter.call(el.parentElement.children, function (child) {
-        return child.classList.contains('reveal');
-      });
-      var index = siblings.indexOf(el);
-      if (index > 0) el.style.setProperty('--reveal-delay', Math.min(index * 0.06, 0.3) + 's');
-    });
-
-    var revealer = new IntersectionObserver(function (entries, observer) {
-      entries.forEach(function (entry) {
-        if (!entry.isIntersecting) return;
-        entry.target.classList.add('is-visible');
-        observer.unobserve(entry.target);
-      });
-    }, { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
-
-    revealItems.forEach(function (el) { revealer.observe(el); });
-    window.addEventListener('beforeprint', revealAll);
-  }
-
   /* ---------- Copy email ---------- */
   document.querySelectorAll('[data-copy]').forEach(function (button) {
     if (!navigator.clipboard || !window.isSecureContext) return;
@@ -184,7 +152,7 @@
       window.clearTimeout(resetTimer);
       resetTimer = window.setTimeout(function () {
         button.classList.remove('is-copied');
-        if (label) label.textContent = 'Copy email';
+        if (label) label.textContent = 'Copy';
         if (status) status.textContent = '';
       }, 2200);
     });

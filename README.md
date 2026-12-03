@@ -1,6 +1,6 @@
 # ahmadner.github.io
 
-Personal portfolio of **Ahmad Nueirat**, Full Stack Web Developer, live at **https://ahmadner.github.io/**.
+Personal portfolio of **Ahmad Nueirat**, Full Stack Developer & DevOps Engineer, live at **https://ahmadner.github.io/**.
 
 A single, fast static page: semantic HTML, one stylesheet and a small vanilla JavaScript file. It has no framework, no build step and no dependencies, so GitHub Pages serves the repository exactly as committed.
 
@@ -11,7 +11,7 @@ index.html                  Portfolio page (all sections)
 404.html                    Custom "not found" page (root-absolute paths)
 assets/
   css/styles.css            Design tokens (light/dark), layout and components
-  js/main.js                Progressive enhancement: menu, theme, scroll-spy, reveal, copy email
+  js/main.js                Progressive enhancement: menu, theme, scroll-spy, copy email
   img/                      Portrait (WebP + JPEG fallback) and Open Graph image
   icons/                    SVG favicon, Apple touch icon, manifest icons
   files/Ahmad-Nueirat-Resume.pdf
@@ -38,8 +38,8 @@ GitHub Pages publishes the `main` branch from the repository root (**Settings â†
 
 ## Updating content
 
-All content lives in `index.html`, grouped by section (`#about`, `#skills`, `#experience`, `#projects`, `#education`, `#resume`, `#contact`).
+All content lives in `index.html`, grouped by section (`#top`, `#experience`, `#projects`, `#skills`, `#education`, `#contact`).
 
-- **Resume:** replace `assets/files/Ahmad-Nueirat-Resume.pdf` (keep the filename, or update the links in `index.html` and `404.html`), then update the size and page count shown in the Resume section.
+- **Resume:** replace `assets/files/Ahmad-Nueirat-Resume.pdf` (keep the filename, or update the links in `index.html` and `404.html`), then update the size and page count shown in the CV box under Contact.
 - **Sitemap:** update `<lastmod>` in `sitemap.xml` after significant content changes.
 - **Social preview:** `assets/img/og-image.jpg` is 1200 Ã— 630.

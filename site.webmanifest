@@ -1,12 +1,12 @@
 {
-  "name": "Ahmad Nueirat — Full Stack Web Developer",
+  "name": "Ahmad Nueirat — Full Stack Developer & DevOps Engineer",
   "short_name": "Ahmad Nueirat",
-  "description": "Portfolio of Ahmad Nueirat, Full Stack Web Developer.",
+  "description": "Portfolio of Ahmad Nueirat, Full Stack Developer & DevOps Engineer.",
   "start_url": "/",
   "scope": "/",
   "display": "browser",
-  "background_color": "#f7f6f3",
-  "theme_color": "#f7f6f3",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
   "icons": [
     { "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "/assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
